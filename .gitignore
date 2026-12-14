@@ -1,0 +1,9 @@
+*.o
+tweets_generator
+snakes_and_ladders
+mlpnetwork
+*.out
+.DS_Store
+._*
+.idea/
+cmake-build-*/
